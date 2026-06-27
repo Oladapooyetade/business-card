@@ -1,0 +1,19 @@
+.card {
+    display: flex;
+    width:500px;
+    justify-content: center;
+    background-color: bisque;
+    padding: 20px;
+    border-radius: 30px;
+    border-bottom: 10px solid purple;
+    margin: 20px auto;
+    height:200px;
+    
+ }   
+.card2 {
+    margin-left:5px;
+    font-family:Verdana, Geneva, Tahoma, sans-serif;
+    text-align: center;
+
+}
+
