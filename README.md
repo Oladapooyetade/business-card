@@ -1,1 +1,1 @@
-Business Card design for Scrimba fullstack webdev youtube tutorial.
+Business Card design from Scrimba fullstack webdev youtube tutorial.
